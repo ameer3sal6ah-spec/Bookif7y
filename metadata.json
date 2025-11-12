@@ -1,0 +1,5 @@
+{
+  "name": "Bookify Hotel Booking",
+  "description": "A sleek and modern online hotel reservation system that allows users to browse, filter, and book hotel rooms. This application features a beautiful, responsive UI built with React and Tailwind CSS, and uses the Gemini API to dynamically generate hotel and room data, simulating a real-world booking experience.",
+  "requestFramePermissions": []
+}
